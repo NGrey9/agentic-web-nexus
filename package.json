@@ -1,0 +1,12 @@
+{
+  "name": "blastgrid-agentic-web-nexus",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "BlastGrid — Open Agentic Web (MVP Profile 0.3) SRE Service Topology, Google SRE MWMBR Error-Budget & Tamper-Evident SHA-256 Postmortem Workbench",
+  "scripts": {
+    "serve": "node scripts/serve.mjs --port 8090",
+    "test": "node --test \"tests/*.test.mjs\""
+  },
+  "license": "MIT"
+}

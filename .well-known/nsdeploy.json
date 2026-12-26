@@ -1,0 +1,18 @@
+{
+  "protocol": "nsdeploy-link/v1",
+  "exports": [
+    {
+      "network": "blastgrid_sre",
+      "front_man": "blastgrid_coordinator",
+      "aliases": [
+        "blastgrid_sre",
+        "blastgrid_coordinator"
+      ],
+      "url": "blastgrid_sre"
+    }
+  ],
+  "imports": [],
+  "link_updates": {
+    "mode": "browser-local"
+  }
+}

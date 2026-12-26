@@ -1,0 +1,11 @@
+{
+  "headers": [
+    {
+      "source": "/(agent-manifest\\.json|blastgrid_sre\\.network\\.json|blastgrid_sre\\.hocon|links\\.json|agent-mcp\\.json|\\.well-known/.*|bridge/.*)",
+      "headers": [
+        { "key": "Access-Control-Allow-Origin", "value": "*" },
+        { "key": "Access-Control-Allow-Methods", "value": "GET, HEAD, OPTIONS" }
+      ]
+    }
+  ]
+}
